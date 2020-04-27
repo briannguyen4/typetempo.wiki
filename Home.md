@@ -1,6 +1,6 @@
 # Astral Fiends
 ## Background
-*Astral Fiends* is a fixed shooter game inspired by Space Invaders. Take down unwavering hordes of galactic enemies until you and attempt to reach a high score! 
+*Astral Fiends* is a fixed shooter game inspired by Space Invaders. Take down unwavering hordes of galactic enemies and try to reach the high score! 
 
 This game will utilize JavaScript, HTML5, and CSS.
 ## Functionality & MVP

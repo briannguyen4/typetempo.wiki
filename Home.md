@@ -10,7 +10,7 @@ With this space shooting game, users will be able to:
 * Shoot projectiles by pressing the space button
 
 In addition, this project will include:
-* A modal describing details of the game and instructions
+* A modal describing the game with basic instructions
 * A production README
 ## Wireframes
 ![Wireframe](https://i.imgur.com/wDCuURf.png)

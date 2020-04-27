@@ -20,4 +20,5 @@ This project will implement the following:
 * TBD
 ## Implementation Timeline
 Day 1 - Setup webpack, entry file, node modules
+
 Day 2 - Begin writing game logic

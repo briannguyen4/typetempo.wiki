@@ -13,7 +13,7 @@ In addition, this project will include:
 * A modal describing details of the game and instructions
 * A production README
 ## Wireframes
-
+![Wireframe](https://wireframe.cc/b8u81C)
 ## Architecture and Technologies
 This project will implement the following:
 * JavaScript for overall game logic

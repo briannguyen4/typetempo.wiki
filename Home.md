@@ -1,4 +1,4 @@
-# Astral Fiends
+# Typer
 ## Background
 *Typer* is a game that tests how fast you can type through various text exercepts and calculates a WPM.
 

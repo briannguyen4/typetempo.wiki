@@ -1,13 +1,14 @@
 # Typer
 ## Background
-*Typer* is a game that tests how fast you can type through various text exercepts and calculates a WPM.
+*Typer* is a game that challenges how fast a player can accurately type various text exercepts, and calculates total WPM.
 
 This game will utilize JavaScript, HTML5, and CSS.
 ## Functionality & MVP
 Users will be able to:
 * Start the game by clicking the screen 
-* Input text while being indicated whether it matches the words on the screen.
-* Choose from amounts of excerpts.
+* Input text while being indicated whether it matches the words on the screen
+* Choose amounts of excerpts
+* Select categories
 
 In addition, this project will include:
 * A modal describing the game with basic instructions

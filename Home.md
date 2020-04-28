@@ -1,13 +1,13 @@
 # Astral Fiends
 ## Background
-*Astral Fiends* is a fixed shooter game inspired by Space Invaders. Take down unwavering hordes of galactic enemies and try to reach the high score! 
+*Typer* is a game that tests how fast you can type through various text exercepts and calculates a WPM.
 
 This game will utilize JavaScript, HTML5, and CSS.
 ## Functionality & MVP
-With this space shooting game, users will be able to:
-* Start the game by clicking the screen or pressing any key
-* Control the player ship with the arrow or WASD buttons
-* Shoot projectiles by pressing the space button
+Users will be able to:
+* Start the game by clicking the screen 
+* Input text while being indicated whether it matches the words on the screen.
+* Choose from amounts of excerpts.
 
 In addition, this project will include:
 * A modal describing the game with basic instructions

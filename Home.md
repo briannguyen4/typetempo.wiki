@@ -1,6 +1,6 @@
-# Typer
+# TypeTempo
 ## Background
-*Typer* is a game that challenges how fast a player can accurately type various text exercepts, and calculates total WPM.
+*TypeTempo* is a game that challenges how fast a player can accurately type various text exercepts, and calculates total WPM.
 
 This game will utilize JavaScript, HTML5, and CSS.
 ## Functionality & MVP

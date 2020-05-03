@@ -17,8 +17,8 @@ In addition, this project will include:
 ![Wireframe](https://i.imgur.com/wDCuURf.png)
 ## Architecture and Technologies
 This project will implement the following:
-* JavaScript for overall game logic
-* TBD
+* JavaScript for overall game mechanics 
+* HTML5 and CSS to render game visually on screen
 ## Implementation Timeline
 Day 1 - Setup webpack, entry file, node modules
 
